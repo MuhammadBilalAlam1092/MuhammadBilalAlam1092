@@ -16,7 +16,7 @@ My work sits across data strategy, analytics delivery, data governance, Microsof
 
 ## Featured Project
 
-### ### [Data Governance & Catalogue Framework](https://github.com/MuhammadBilalAlam1092/data-governance-catalogue-framework)
+### [Data Governance & Catalogue Framework](https://github.com/MuhammadBilalAlam1092/data-governance-catalogue-framework)
 
 A practical framework for turning scattered datasets into governed, searchable and AI-ready data products.
 
